@@ -1,0 +1,10 @@
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 20px;
+  transition: background-color 0.3s;
+
+  &.toggled {
+    background-color: #ff5722; // couleur lorsqu'on toggle
+  }
+}
